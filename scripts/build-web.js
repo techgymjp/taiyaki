@@ -13,12 +13,13 @@ for (const item of [
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
 }
 // アプリ(Android / iOS)に同梱するときは、Web 版だけの部分を取り除く。
-// 目印: HTML は <!-- web-only --> … <!-- /web-only -->、JS は // web-only:start … // web-only:end
+// 目印: HTML は <!-- web-only --> … <!-- /web-only -->、JS は // web-only:start … // web-only:end、CSS は /* web-only:start */ … /* web-only:end */
 // （アプリの中で隠しているだけの機能は、iOS の審査で「隠した機能」(Guideline 5.6)と見なされるため）
 if (process.env.APP_BUILD === '1') {
   const rules = [
     [/[ \t]*<!-- web-only[\s\S]*?<!-- \/web-only -->\n?/g],
     [/[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g],
+    [/[ \t]*\/\* web-only:start \*\/[\s\S]*?\/\* web-only:end \*\/\n?/g],
   ];
   for (const rel of fs.readdirSync(out).filter((f) => /\.(html|js)$/.test(f))) {
     const file = path.join(out, rel);
@@ -26,7 +27,7 @@ if (process.env.APP_BUILD === '1') {
     for (const [re] of rules) text = text.replace(re, '');
     fs.writeFileSync(file, text);
     // 取り除き忘れがあれば、アプリ用のビルドを止める
-    if (/play\.google\.com|web-only/.test(text)) {
+    if (/play\.google\.com|web-only|storeLink/.test(text)) {
       console.error(`${rel} に Web 版だけの部分が残っています`);
       process.exit(1);
     }

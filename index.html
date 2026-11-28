@@ -60,8 +60,15 @@
   }
   #rescue p { margin: 0 0 10px; }
   #rescue .btn { font-size: 15px; padding: 10px 0; }
+  /* web-only:start */
+  #storeLink {
+    left: 45px; top: 482px; width: 270px; padding: 7px 0; border-radius: 18px;
+    background: #000c; color: #fff; text-align: center; text-decoration: none;
+    font: bold 13px sans-serif; box-shadow: 0 3px 10px #0006;
+  }
+  /* web-only:end */
   #legal {
-    left: 0; top: 488px; width: 360px; text-align: center;
+    left: 0; top: 522px; width: 360px; text-align: center;
     font: 11px sans-serif; color: #fff;
   }
   #legal a { color: #ffe9a8; margin: 0 4px; }
@@ -77,6 +84,9 @@
     <button id="playBtn" class="btn" type="button" data-t="play">▶ プレイ</button>
     <button id="howtoBtn" class="btn sub" type="button" data-t="howtoBtn">あそびかた</button>
   </div>
+  <!-- web-only: Android アプリ(Google Play)へのリンク。アプリ用のビルド(npm run build:app)では取り除く -->
+  <a id="storeLink" href="https://play.google.com/store/apps/details?id=jp.techgym.taiyaki" target="_blank" rel="noopener" data-t="storeLink" hidden>▶ Android アプリ版（Google Play）</a>
+  <!-- /web-only -->
   <div id="legal" hidden>
     <span id="buildInfo"></span>
     <a id="privacyLink" href="https://techgym.jp/privacy-policy/" target="_blank" rel="noopener" data-t="privacy">プライバシーポリシー</a>
@@ -164,6 +174,9 @@ const I18N = {
     ojReady: 'よし、\n焼けたな…', ojDone: 'へい、\nいっちょあがり！',
     bonks: ['うわっ！', 'なんだぁ!?', 'ぶほっ', 'まぶしっ！', 'じゃまだよ！', 'おわっ！？'],
     langBtn: 'EN',
+    // web-only:start
+    storeLink: '▶ Android アプリ版（Google Play）',
+    // web-only:end
     tagline: 'おじさんに取られる前に、気球で昇天させよう',
     play: '▶ プレイ', howtoBtn: 'あそびかた', toTitle: 'タイトルへ', resume: '再開', paused: 'ポーズ',
     retryBtn: 'もう一度', share: '📤 結果をシェア',
@@ -202,6 +215,9 @@ const I18N = {
     ojReady: 'Alright,\nthis one\'s done…', ojDone: 'There ya go,\none order up!',
     bonks: ['Whoa!', 'What the!?', 'Pfft!', 'Too bright!', 'Outta my way!', 'Huh!?'],
     langBtn: '日本',
+    // web-only:start
+    storeLink: '▶ Android app (Google Play)',
+    // web-only:end
     tagline: 'Send them up to heaven before he grabs them!',
     play: '▶ Play', howtoBtn: 'How to play', toTitle: 'Title', resume: 'Resume', paused: 'Paused',
     retryBtn: 'Play again', share: '📤 Share result',
@@ -993,6 +1009,10 @@ function updateUI() {
   const free = !adBusy;
   showEl('titleMenu', state === 'title' && free);
   showEl('legal', state === 'title' && free);
+  // web-only:start  Web 版だけ、タイトル画面に Android アプリ版へのリンクを出す
+  const sl = $('storeLink');
+  if (sl.hidden === (state === 'title' && free && !NATIVE)) sl.hidden = !sl.hidden;
+  // web-only:end
   showEl('lang', state === 'title' && free);
   showEl('howtoMenu', state === 'howto' && free);
   showEl('pauseMenu', state === 'play' && paused && free);
