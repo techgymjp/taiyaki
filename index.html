@@ -27,7 +27,7 @@
   #ui button, #ui a { font-family: var(--font) !important; }
   /* font の一括指定で行の高さが戻らないよう !important（アラビア語などでボタンの高さをそろえる） */
   .btn { white-space: nowrap; overflow: hidden; line-height: 1.2 !important; }
-  #storeLink { white-space: nowrap; overflow: hidden; line-height: 1.2 !important; }
+  .fit { white-space: nowrap; overflow: hidden; line-height: 1.2 !important; }
   /* 取り返す案内のボタンは長い言語もあるので 2 行まで折り返す */
   #rescue .btn { white-space: normal; font-size: 13px; padding: 8px 6px; }
   /* 言語メニュー（タイトル画面の言語ボタンで開く） */
@@ -104,7 +104,7 @@
     <button id="howtoBtn" class="btn sub" type="button" data-t="howtoBtn">あそびかた</button>
   </div>
   <!-- web-only: Android アプリ(Google Play)へのリンク。アプリ用のビルド(npm run build:app)では取り除く -->
-  <a id="storeLink" href="https://play.google.com/store/apps/details?id=jp.techgym.taiyaki" target="_blank" rel="noopener" data-t="storeLink" hidden>▶ Android アプリ版（Google Play）</a>
+  <a id="storeLink" class="fit" href="https://play.google.com/store/apps/details?id=jp.techgym.taiyaki" target="_blank" rel="noopener" data-t="storeLink" hidden>▶ Android アプリ版（Google Play）</a>
   <!-- /web-only -->
   <div id="legal" hidden>
     <span id="buildInfo"></span>
@@ -231,7 +231,7 @@ for (const code of LANGS) {
 }
 // ボタンの文字が入りきらなければ小さくする
 function fitButtons() {
-  document.querySelectorAll('#ui .btn:not(#rescue .btn), #storeLink').forEach(el => {
+  document.querySelectorAll('#ui .btn:not(#rescue .btn), #ui .fit').forEach(el => {
     if (el.offsetParent === null) return;
     el.style.fontSize = '';
     let f = parseFloat(getComputedStyle(el).fontSize);
