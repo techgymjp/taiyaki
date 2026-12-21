@@ -7,7 +7,7 @@ const out = path.join(root, 'www');
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
 for (const item of [
-  'index.html', 'taiyaki3d.js', 'ojisan3d.js', 'ads.js', 'vendor',
+  'index.html', 'taiyaki3d.js', 'ojisan3d.js', 'ads.js', 'vendor', 'lang',
 ]) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
@@ -21,7 +21,11 @@ if (process.env.APP_BUILD === '1') {
     [/[ \t]*\/\/ web-only:start[\s\S]*?\/\/ web-only:end\n?/g],
     [/[ \t]*\/\* web-only:start \*\/[\s\S]*?\/\* web-only:end \*\/\n?/g],
   ];
-  for (const rel of fs.readdirSync(out).filter((f) => /\.(html|js)$/.test(f))) {
+  const files = [
+    ...fs.readdirSync(out).filter((f) => /\.(html|js)$/.test(f)),
+    ...fs.readdirSync(path.join(out, 'lang')).map((f) => path.join('lang', f)),
+  ];
+  for (const rel of files) {
     const file = path.join(out, rel);
     let text = fs.readFileSync(file, 'utf8');
     for (const [re] of rules) text = text.replace(re, '');

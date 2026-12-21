@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <!-- 英語の端末ではアプリ名を英語で表示する -->
+    <!-- この言語の端末で、ホーム画面に出るアプリ名 -->
     <string name="app_name">Taiyaki-chan</string>
     <string name="title_activity_main">Taiyaki-chan</string>
 </resources>
