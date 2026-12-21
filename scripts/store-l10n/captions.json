@@ -1,0 +1,184 @@
+{
+ "ja-JP": {
+  "font": "Noto Sans JP",
+  "shots": "ja",
+  "title": "とべ！たいやきちゃん 反射神経タップゲーム",
+  "split": " ",
+  "c": [
+   "おじさんに取られる前に、\nたい焼きを救え！",
+   "焼きあがった瞬間に\nタップ！",
+   "助けたたい焼きは、\n気球で昇天",
+   "遅れると、\nおじさんに取られる！"
+  ]
+ },
+ "en-US": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: Reflex Tap Game",
+  "split": ": ",
+  "c": [
+   "Save the taiyaki before the old man grabs them!",
+   "Tap the taiyaki the moment it's baked!",
+   "Saved taiyaki float up to heaven by balloon",
+   "Too slow, and the old man takes it!"
+  ]
+ },
+ "es-419": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: Reflejos rápidos",
+  "split": ": ",
+  "c": [
+   "¡Salva los taiyaki antes de que el señor los agarre!",
+   "¡Toca el taiyaki apenas esté listo!",
+   "Los taiyaki salvados suben al cielo en globo",
+   "Si tardas, ¡el señor se lo lleva!"
+  ]
+ },
+ "pt-BR": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: Jogo de Reflexo",
+  "split": ": ",
+  "c": [
+   "Salve os taiyaki antes que o senhor os pegue!",
+   "Toque no taiyaki assim que ficar pronto!",
+   "Os taiyaki salvos sobem ao céu de balão",
+   "Se demorar, o senhor leva o taiyaki!"
+  ]
+ },
+ "de-DE": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: Reaktionsspiel",
+  "split": ": ",
+  "c": [
+   "Rette die Taiyaki, bevor der alte Mann sie schnappt!",
+   "Tippe den Taiyaki an, sobald er fertig ist!",
+   "Gerettete Taiyaki schweben im Ballon in den Himmel",
+   "Zu langsam? Dann schnappt er ihn sich!"
+  ]
+ },
+ "fr-FR": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan : jeu de réflexes",
+  "split": " : ",
+  "c": [
+   "Sauve les taiyaki avant que le vieux monsieur les prenne !",
+   "Touche le taiyaki dès qu'il est cuit !",
+   "Les taiyaki sauvés montent au ciel en montgolfière",
+   "Trop lent ? Le vieux monsieur le prend !"
+  ]
+ },
+ "it-IT": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: riflessi pronti",
+  "split": ": ",
+  "c": [
+   "Salva i taiyaki prima che il signore li afferri!",
+   "Tocca il taiyaki appena è cotto!",
+   "I taiyaki salvati salgono in cielo in mongolfiera",
+   "Troppo lento? Il signore se lo prende!"
+  ]
+ },
+ "ko-KR": {
+  "font": "Noto Sans KR",
+  "shots": "en",
+  "title": "날아라! 붕어빵 반사신경 탭 게임",
+  "split": "! ",
+  "keep": "!",
+  "c": [
+   "아저씨에게 뺏기기 전에\n붕어빵을 구하라!",
+   "구워지는 순간 탭!",
+   "구한 붕어빵은\n열기구를 타고 하늘나라로",
+   "늦으면 아저씨가 가져가요!"
+  ]
+ },
+ "zh-TW": {
+  "font": "Noto Sans TC",
+  "shots": "en",
+  "title": "飛吧！鯛魚燒 反應力點擊遊戲",
+  "split": " ",
+  "c": [
+   "在大叔拿走之前，\n救出鯛魚燒！",
+   "烤好的瞬間\n就點下去！",
+   "救出的鯛魚燒\n搭熱氣球升天",
+   "太慢的話，\n就會被大叔拿走！"
+  ]
+ },
+ "id": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: Game Refleks",
+  "split": ": ",
+  "c": [
+   "Selamatkan taiyaki sebelum diambil si paman!",
+   "Ketuk taiyaki begitu matang!",
+   "Taiyaki yang selamat terbang ke surga naik balon",
+   "Terlambat? Si paman akan mengambilnya!"
+  ]
+ },
+ "ru-RU": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: игра на реакцию",
+  "split": ": ",
+  "c": [
+   "Спаси тайяки, пока старик их не забрал!",
+   "Жми на тайяки, как только он испечётся!",
+   "Спасённые тайяки улетают на небо на воздушном шаре",
+   "Не успел — старик заберёт его!"
+  ]
+ },
+ "vi": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: Game phản xạ",
+  "split": ": ",
+  "c": [
+   "Cứu bánh taiyaki trước khi ông chú lấy mất!",
+   "Chạm ngay khi bánh vừa chín!",
+   "Bánh được cứu bay lên thiên đường bằng khinh khí cầu",
+   "Chậm tay là ông chú lấy mất!"
+  ]
+ },
+ "tr-TR": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Taiyaki-chan: Refleks Oyunu",
+  "split": ": ",
+  "c": [
+   "Yaşlı adam kapmadan taiyakileri kurtar!",
+   "Taiyaki pişer pişmez dokun!",
+   "Kurtarılan taiyakiler balonla cennete uçar",
+   "Geç kalırsan yaşlı adam onu alır!"
+  ]
+ },
+ "th": {
+  "font": "Noto Sans Thai",
+  "shots": "en",
+  "title": "Taiyaki-chan: เกมวัดรีเฟล็กซ์",
+  "split": ": ",
+  "c": [
+   "ช่วยไทยากิก่อนที่ลุงจะคว้าไป!",
+   "แตะทันทีที่ขนมสุก!",
+   "ไทยากิที่รอดจะลอยขึ้นสวรรค์ด้วยบอลลูน",
+   "ช้าไป ลุงจะคว้าไปเลย!"
+  ]
+ },
+ "ar": {
+  "font": "Noto Sans Arabic",
+  "shots": "en",
+  "rtl": true,
+  "title": "Taiyaki-chan: لعبة ردة الفعل",
+  "split": ": ",
+  "c": [
+   "أنقذ التاياكي قبل أن يأخذها العجوز!",
+   "انقر على التاياكي فور نضجها!",
+   "تطير التاياكي المُنقَذة إلى السماء بالمنطاد",
+   "إن تأخرت، سيأخذها العجوز!"
+  ]
+ }
+}
