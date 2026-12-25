@@ -44,7 +44,7 @@
   privacyUrl: "https://techgym.jp/privacy-policy-en/",
   adSettings: "การตั้งค่าโฆษณา",
   shareDialog: "แชร์ผล",
-  shareText: (n, r) => `🐟 ฉันช่วยไทยากิได้ ${n} ชิ้นในเกม Taiyaki-chan!${r ? ` (เอาคืน ${r} ครั้ง)` : ''}\n#taiyaki`,
+  shareText: (n, r) => `🐟 ฉันช่วยไทยากิได้ ${n} ชิ้นในเกม Taiyaki-chan!${r ? ` (เอาคืน ${r} ครั้ง)` : ''}\n#taiyaki #techgym`,
   copied: "คัดลอกแล้ว",
   shareX: "𝕏 โพสต์",
   shareCopy: "คัดลอก",

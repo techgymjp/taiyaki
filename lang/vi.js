@@ -44,7 +44,7 @@
   privacyUrl: "https://techgym.jp/privacy-policy-en/",
   adSettings: "Cài đặt quảng cáo",
   shareDialog: "Chia sẻ kết quả",
-  shareText: (n, r) => `🐟 Mình đã cứu ${n} bánh taiyaki trong Taiyaki-chan!${r ? ` (lấy lại ${r} lần)` : ''}\n#taiyaki`,
+  shareText: (n, r) => `🐟 Mình đã cứu ${n} bánh taiyaki trong Taiyaki-chan!${r ? ` (lấy lại ${r} lần)` : ''}\n#taiyaki #techgym`,
   copied: "Đã sao chép",
   shareX: "𝕏 Đăng",
   shareCopy: "Sao chép",

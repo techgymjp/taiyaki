@@ -44,7 +44,7 @@
   privacyUrl: "https://techgym.jp/privacy-policy-en/",
   adSettings: "Reklam ayarları",
   shareDialog: "Sonucu paylaş",
-  shareText: (n, r) => `🐟 Taiyaki-chan'da ${n} taiyaki kurtardım!${r ? ` (${r} kez geri alındı)` : ''}\n#taiyaki`,
+  shareText: (n, r) => `🐟 Taiyaki-chan'da ${n} taiyaki kurtardım!${r ? ` (${r} kez geri alındı)` : ''}\n#taiyaki #techgym`,
   copied: "Kopyalandı",
   shareX: "𝕏 Paylaş",
   shareCopy: "Kopyala",

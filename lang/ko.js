@@ -44,7 +44,7 @@
   privacyUrl: "https://techgym.jp/privacy-policy-en/",
   adSettings: "광고 설정",
   shareDialog: "결과 공유",
-  shareText: (n, r) => `🐟 날아라! 붕어빵에서 붕어빵 ${n}개를 구했어요!${r ? ` (되찾기 ${r}회)` : ''}\n#붕어빵`,
+  shareText: (n, r) => `🐟 날아라! 붕어빵에서 붕어빵 ${n}개를 구했어요!${r ? ` (되찾기 ${r}회)` : ''}\n#붕어빵 #techgym`,
   copied: "복사했어요",
   shareX: "𝕏 게시",
   shareCopy: "복사",

@@ -44,7 +44,7 @@
   privacyUrl: "https://techgym.jp/privacy-policy-en/",
   adSettings: "廣告設定",
   shareDialog: "分享結果",
-  shareText: (n, r) => `🐟 我在「飛吧！鯛魚燒」救出了 ${n} 個鯛魚燒！${r ? `（搶回 ${r} 次）` : ''}\n#鯛魚燒`,
+  shareText: (n, r) => `🐟 我在「飛吧！鯛魚燒」救出了 ${n} 個鯛魚燒！${r ? `（搶回 ${r} 次）` : ''}\n#鯛魚燒 #techgym`,
   copied: "已複製",
   shareX: "𝕏 發文",
   shareCopy: "複製",

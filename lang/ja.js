@@ -44,7 +44,7 @@
   privacyUrl: "https://techgym.jp/privacy-policy/",
   adSettings: "広告の設定",
   shareDialog: "結果をシェア",
-  shareText: (n, r) => `🐟とべ！たいやきちゃんで、たい焼きを ${n} 匹 昇天させました！${r ? `（取り返し ${r} 回）` : ''}\n#とべたいやきちゃん #たい焼き`,
+  shareText: (n, r) => `🐟とべ！たいやきちゃんで、たい焼きを ${n} 匹 昇天させました！${r ? `（取り返し ${r} 回）` : ''}\n#とべたいやきちゃん #たい焼き #techgym`,
   copied: "コピーしました",
   shareX: "𝕏 ポスト",
   shareCopy: "コピー",
