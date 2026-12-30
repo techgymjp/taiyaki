@@ -8,6 +8,8 @@ fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
 for (const item of [
   'index.html', 'taiyaki3d.js', 'ojisan3d.js', 'ads.js', 'vendor', 'lang',
+  // SNS のカード用の画像（Web 版のみ。アプリには入れない）
+  ...(process.env.APP_BUILD === '1' ? [] : ['ogp.jpg']),
 ]) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
